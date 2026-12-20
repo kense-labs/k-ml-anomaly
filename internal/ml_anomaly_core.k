@@ -1,4 +1,4 @@
-namespace core;
+namespace ml_anomaly_core;
 
 import std;
 import math;

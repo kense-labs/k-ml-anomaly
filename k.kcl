@@ -1,6 +1,6 @@
 package {
     name = "ml_anomaly"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1696 K 异常评分 (科学计算与智能 / 传统机器学习)"

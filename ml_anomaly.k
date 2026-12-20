@@ -2,7 +2,7 @@ namespace ml_anomaly;
 
 import std;
 import math;
-import .internal.core;
+import .internal.ml_anomaly_core;
 
 struct AnomalyScore {
     ok:         bool = false,
@@ -24,7 +24,7 @@ fn score_anomaly(baseline: const f64[:], query: f64, thresh: f64) -> AnomalyScor
     }
     var mu = 0.0;
     var sd = 0.0;
-    core::fit_normal_scale(baseline, n, mu, sd);
+    ml_anomaly_core::fit_normal_scale(baseline, n, mu, sd);
     if sd <= 1.0e-12 {
         return AnomalyScore { ok: false, rc: 2, .. };
     }

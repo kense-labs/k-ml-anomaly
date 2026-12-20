@@ -1,6 +1,6 @@
 # k-ml-anomaly
 
-K1696 · 异常评分 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1696 · 异常评分 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 仅在正常训练前缀拟合稳健尺度的一维异常评分器，输出标准化异常分与异常告警标志。
 
@@ -11,7 +11,7 @@ K1696 · 异常评分 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ml_anomaly;`：
 
 ```sh
-k add kense-labs/k-ml-anomaly --version "^0.1.0"
+k add kense-labs/k-ml-anomaly --version "^0.1.1"
 k lock
 k audit
 ```

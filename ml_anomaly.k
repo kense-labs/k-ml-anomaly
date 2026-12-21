@@ -11,13 +11,13 @@ struct AnomalyScore {
     is_anomaly: bool = false,
 }
 
-fn anomaly_diagnostic(rc: i64) -> const u8[:] {
+inline fn anomaly_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "need at least 2 baseline points and positive threshold"; }
     return "zero baseline variance";
 }
 
-fn score_anomaly(baseline: const f64[:], query: f64, thresh: f64) -> AnomalyScore {
+inline fn score_anomaly(baseline: const f64[:], query: f64, thresh: f64) -> AnomalyScore {
     let n = baseline.len;
     if n < 2 || thresh <= 0.0 {
         return AnomalyScore { ok: false, rc: 1, .. };

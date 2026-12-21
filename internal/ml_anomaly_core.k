@@ -3,7 +3,7 @@ namespace ml_anomaly_core;
 import std;
 import math;
 
-fn fit_normal_scale(train: const f64[:], n: i64, mu: f64&, sd: f64&) {
+inline fn fit_normal_scale(train: const f64[:], n: i64, mu: f64&, sd: f64&) {
     var m = 0.0;
     for i in 0..n { m += train[i]; }
     m /= (n * 1.0);
